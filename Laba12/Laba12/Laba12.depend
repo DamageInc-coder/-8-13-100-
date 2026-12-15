@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1796163531 source:c:\users\kya85\onedrive\Рабочий стол\laba12\laba12\main.c
+	<stdio.h>
+	<stdlib.h>
+	<stdarg.h>
+

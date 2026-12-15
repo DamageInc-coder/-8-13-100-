@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1796163531 source:c:\users\kya85\onedrive\Рабочий стол\laba10\laba10\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+
+1796163531 source:c:\users\kya85\onedrive\Рабочий стол\op-labs-8-13-main\op-labs-8-13-main\laba10\laba10\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+
